@@ -63,5 +63,22 @@ X=56
 
 
 
+#  Output and input 
+
+boy_name=input("boy_name:")
+girl_name=input("girl_name :")
+
+print(boy_name,"loves" ,girl_name)
+
+boy_name=(input("boy_name:"))
+boy_age=int(input("boy_age:"))
+girl_name=(input("girl_name:"))
+girl_age=int(input("girl_age:"))
+
+age_diff = abs(girl_age - boy_age)
+
+print(f"{boy_name} loves {girl_name}.age_difference_is {age_diff}")
+
+
 
 
