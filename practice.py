@@ -82,3 +82,63 @@ print(f"{boy_name} loves {girl_name}.age_difference_is {age_diff}")
 
 
 
+
+#marks  caluculations
+
+
+
+accountancy_marks=int(input("accountancy_marks:"))
+economics_marks=int(input("economics_marks:"))
+
+total_marks=(accountancy_marks+economics_marks)
+
+#print(f"{accountancy_marks}+{economics_marks}={total_marks}")
+#print(f"total_marks:{total_marks}")
+
+
+
+# money tracker
+
+total_money=int(input("total_money: "))
+money_spent=int(input("money_spent: "))
+left_over_money=(total_money-money_spent)
+
+#print(f"left_over_money : {left_over_money}")
+
+
+
+#age caluculations
+
+birth_year=int(input("birth_year"))
+present_year=int(input("present_year"))
+
+present_age= abs(birth_year - present_year)
+
+print(f"present_age : {present_age}")
+
+
+
+
+#item price and quantity calculations
+
+item_price=int(input("item_price"))
+item_quantity=int(input("item_quantity"))
+
+total_item=(item_price*item_quantity)
+
+print(f"total_item : {total_item}")
+
+
+
+
+
+# subject percentage caluculators
+
+
+marks_obtained=int(input("marks_obtained: "))
+max_marks=int(input("max_marks: "))
+
+marks_awarded=(marks_obtained / max_marks *100)
+
+print(f"marks_awarded = {marks_awarded}")
+
