@@ -142,3 +142,47 @@ marks_awarded=(marks_obtained / max_marks *100)
 
 print(f"marks_awarded = {marks_awarded}")
 
+
+#string manipulation
+
+
+first_name = "mary"
+last_name = "joseph" 
+full_name = first_name + " " + last_name
+
+print(full_name)
+
+
+# repetation
+
+greeting = "hello" *6
+print(greeting)
+
+
+# upper case , lower case , strip , replace
+
+
+message= "warning ! "
+
+print(message.upper())
+print(message.lower())
+print(message.strip()*3)
+print(message.replace('warning' ,'alert'))
+
+
+
+# qoutes
+
+
+name= '''she said "hello"'
+     he said "hi" '''
+
+print(name)
+
+
+
+
+
+
+
+
