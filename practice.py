@@ -183,6 +183,36 @@ print(name)
 
 
 
+# assesing string character
+
+name="nayana"
+print(name[3])
+
+
+# string slicing
+
+
+name="nayana"
+print(name[3:5])
+
+print(name[0:5]) #output:python (extracts from index 0 to 4)
+print(name[:5]) # output : python same as above
+print(name[5:]) # programming (from index 5 to end)
+
+#start : end +1 : step  
+#backward indexing
+
+print(name[-4])
+
+
+# escape strings 
+#\n
+#\t
+
+
+
+
+
 
 
 
